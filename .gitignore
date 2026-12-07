@@ -1,0 +1,18 @@
+# Xcode & Swift
+*.xcodeproj/
+!*.xcodeproj/project.pbxproj
+xcuserdata/
+DerivedData/
+build/
+.DS_Store
+
+# Signing & Secrets
+*.key
+*.cer
+*.p12
+*.mobileprovision
+*.ipa
+*.xcarchive
+
+# Local Logs
+conversation_history.txt
